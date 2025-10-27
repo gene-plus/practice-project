@@ -15,11 +15,49 @@
 
 ```
 git-practice-project/
-├── src/              # 源代码
-├── docs/             # 文档
-├── tests/            # 测试文件
-├── build/            # 构建输出
-└── scripts/          # 构建脚本
+├── README.md                 # 主文档
+├── docs/                     # 文档目录
+│   ├── GIT_GUIDE.md         # Git操作指南
+│   ├── JS_BASICS.md         # JavaScript基础
+│   ├── BUILD_TOOLS.md       # 打包构建工具
+│   ├── NODE_SCRIPTS.md      # Node.js脚本
+│   ├── CSS_GUIDE.md         # CSS指南
+│   ├── ALGORITHM.md         # LeetCode算法练习
+│   └── PROJECT_STRUCTURE.md # 项目结构说明
+├── src/                      # 源代码目录
+│   ├── javascript/
+│   │   ├── basics/
+│   │   │   ├── variables.js
+│   │   │   ├── functions.js
+│   │   │   └── arrays.js
+│   │   ├── algorithms/
+│   │   │   ├── two-sum.js
+│   │   │   └── reverse-string.js
+│   │   └── utils/
+│   │       └── math.js
+│   ├── css/
+│   │   ├── styles.css
+│   │   └── components/
+│   │       └── button.css
+│   └── node-scripts/
+│       ├── file-watcher.js
+│       └── build-script.js
+├── tests/                    # 测试文件
+│   ├── javascript/
+│   │   ├── basics.test.js
+│   │   └── algorithms.test.js
+│   └── setup.js
+├── build/                    # 构建输出目录
+├── scripts/                  # 脚本目录
+│   ├── dev.js
+│   ├── build.js
+│   └── test.js
+├── .gitignore               # Git忽略文件
+├── package.json             # 项目配置
+├── webpack.config.js        # Webpack配置
+├── babel.config.js          # Babel配置
+├── jest.config.js           # Jest测试配置
+└── .eslintrc.js             # ESLint配置
 ```
 
 ## 🚀 快速开始
