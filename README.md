@@ -13,42 +13,42 @@
 
 ## 🏗️ 项目结构
 
-\`\`\`
+```
 git-practice-project/
 ├── src/              # 源代码
 ├── docs/             # 文档
 ├── tests/            # 测试文件
 ├── build/            # 构建输出
 └── scripts/          # 构建脚本
-\`\`\`
+```
 
 ## 🚀 快速开始
 
 ### 1. 克隆项目
-\`\`\`bash
+```bash
 git clone https://github.com/your-username/git-practice-project.git
 cd git-practice-project
-\`\`\`
+```
 
 ### 2. 安装依赖
-\`\`\`bash
+```bash
 npm install
-\`\`\`
+```
 
 ### 3. 开发模式
-\`\`\`bash
+```bash
 npm run dev
-\`\`\`
+```
 
 ### 4. 构建项目
-\`\`\`bash
+```bash
 npm run build
-\`\`\`
+```
 
 ### 5. 运行测试
-\`\`\`bash
+```bash
 npm test
-\`\`\`
+```
 
 ## 📚 学习路径
 
@@ -90,11 +90,11 @@ npm test
 
 ## 🛠️ 可用脚本
 
-- \`npm run dev\` - 启动开发服务器
-- \`npm run build\` - 构建生产版本
-- \`npm test\` - 运行所有测试
-- \`npm run lint\` - 代码检查
-- \`npm run clean\` - 清理构建文件
+- `npm run dev` - 启动开发服务器
+- `npm run build` - 构建生产版本
+- `npm test` - 运行所有测试
+- `npm run lint` - 代码检查
+- `npm run clean` - 清理构建文件
 
 ## 📖 文档
 
